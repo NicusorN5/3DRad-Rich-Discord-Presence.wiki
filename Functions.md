@@ -1,48 +1,51 @@
-A list of helpful articles:
-(Example project plugin usage)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Example-script]
-(String to float array algorithm(Taken from 3D Rad v722 Console Logger) )[https://github.com/NicusorN5/3DRad-Console-Logger/wiki/String-to-float-array-algorithm/]
+# A list of helpful articles:
 
-Here's a list of functions:
+[Example project plugin usage](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Example-script)
 
-(Initialize)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Initialize]
-(Start)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Start]
+[String to float array algorithm(Taken from 3D Rad v722 Console Logger) ](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/String-to-float-array-algorithm/)
 
-(UpdatePresence)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/UpdatePresence]
+# All functions:
 
-(SetAppID)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetAppID]
+[Initialize](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Initialize)
 
-(SetSteamID)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSteamID]
+[Start](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Start)
 
-(GetLastestEvent)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/GetLastestEvent]
+[UpdatePresence](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/UpdatePresence)
 
-(SetState)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetState]
+[SetAppID](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetAppID)
 
-(SetDetails)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetDetails]
+[SetSteamID](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSteamID)
 
-(SetStartTimestamp)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetStartTimestamp]
+[GetLastestEvent](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/GetLastestEvent)
 
-(SetEndTimestamp)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetEndTimestamp]
+[SetState](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetState)
 
-(SetLargeImageKey)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetLargeImageKey]
+[SetDetails](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetDetails)
 
-(SetLargeImageText)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetLargeImageText]
+[SetStartTimestamp](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetStartTimestamp)
 
-(SetSmallImageKey)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSmallImageKey]
+[SetEndTimestamp](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetEndTimestamp)
 
-(SetSmallImageText)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSmallImageText]
+[SetLargeImageKey](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetLargeImageKey)
 
-(SetPartyID)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartyID]
+[SetLargeImageText](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetLargeImageText)
 
-(SetPartySize)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartySize]
+[SetSmallImageKey](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSmallImageKey)
 
-(SetPartyMax)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartyMax]
+[SetSmallImageText](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSmallImageText)
 
-(SetMatchSecret)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetMatchSecret]
+[SetPartyID](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartyID)
 
-(SetJoinSecret)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetJoinSecret]
+[SetPartySize](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartySize)
 
-(SetSpectateSecret)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSpectateSecret]
+[SetPartyMax](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetPartyMax)
 
-(Shutdown)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Shutdown]
+[SetMatchSecret](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetMatchSecret)
 
-(TimeNow)[https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/TimeNow]
+[SetJoinSecret](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetJoinSecret)
+
+[SetSpectateSecret](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/SetSpectateSecret)
+
+[Shutdown](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/Shutdown)
+
+[TimeNow](https://github.com/NicusorN5/3DRad-Rich-Discord-Presence/wiki/TimeNow)
