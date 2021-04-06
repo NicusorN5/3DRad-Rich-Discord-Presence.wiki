@@ -3,7 +3,7 @@ Initializes the plugin's heap memory variables.
 # Parameters
 None.
 
-#Mnemonic
+# Mnemonic
 ```cpp
 void Initialize();
 ```
